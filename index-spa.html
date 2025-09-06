@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Minha Empresa — SPA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <nav class="bg-emerald-600 p-4 fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="#" data-route="home" class="text-white font-semibold">Minha Empresa</a>
+      <ul class="hidden sm:flex gap-6 text-white">
+        <li><a href="#home" data-route="home" class="nav-link">Home</a></li>
+        <li><a href="#servicos" data-route="servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#about" data-route="about" class="nav-link">Sobre</a></li>
+        <li><a href="#contacto" data-route="contacto" class="nav-link">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="app" class="pt-20">
+    <section id="home" class="min-h-screen flex items-center justify-center">
+      <div class="text-center">
+        <h1 class="text-4xl font-extrabold">Bem-vindo — SPA</h1>
+        <p class="mt-2 text-gray-600">Esta é uma versão single-page simples com navegação por hash.</p>
+      </div>
+    </section>
+
+    <section id="servicos" class="hidden min-h-screen p-8">
+      <h2 class="text-3xl font-bold">Serviços (SPA)</h2>
+      <p class="text-gray-600 mt-2">Conteúdo carregado dentro da SPA.</p>
+    </section>
+
+    <section id="about" class="hidden min-h-screen p-8">
+      <h2 class="text-3xl font-bold">Sobre (SPA)</h2>
+    </section>
+
+    <section id="contacto" class="hidden min-h-screen p-8">
+      <h2 class="text-3xl font-bold">Contato (SPA)</h2>
+    </section>
+  </main>
+
+  <script>
+    // SPA simples: mostra/oculta secções por hash
+    function route() {
+      const hash = (location.hash || '#home').replace('#','');
+      document.querySelectorAll('main section').forEach(s => s.classList.add('hidden'));
+      const el = document.getElementById(hash);
+      if (el) el.classList.remove('hidden');
+      // update nav active
+      document.querySelectorAll('.nav-link').forEach(a => {
+        a.classList.toggle('underline', a.getAttribute('data-route') === hash);
+      });
+    }
+    window.addEventListener('hashchange', route);
+    window.addEventListener('load', route);
+  </script>
+</body>
+</html>

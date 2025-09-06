@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Serviços — Minha Empresa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <nav class="bg-emerald-600 p-4 fixed w-full top-0 z-50 shadow">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 text-white font-semibold">
+        <img src="assets/imagens/logo.svg" class="w-8 h-8 rounded-lg"/> Minha Empresa
+      </a>
+      <ul class="hidden sm:flex gap-6 text-white">
+        <li><a href="index.html" class="hover:underline">Home</a></li>
+        <li><a href="servicos.html" class="font-bold underline">Serviços</a></li>
+        <li><a href="about.html" class="hover:underline">Sobre</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="pt-28 max-w-7xl mx-auto px-6 pb-12">
+    <h1 class="text-4xl font-extrabold text-gray-900 text-center">Nossos Serviços</h1>
+    <p class="text-center text-gray-600 mt-2">Soluções completas: do projeto à operação.</p>
+
+    <section class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <article class="bg-white rounded-2xl p-6 shadow">
+        <h3 class="text-2xl font-semibold mb-2">Consultoria em TI</h3>
+        <p class="text-gray-600 mb-3">Diagnósticos, planeamento e roadmap tecnológico.</p>
+        <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+          <li>Avaliação de infraestrutura</li>
+          <li>Desenho de arquitetura</li>
+          <li>Planos de continuidade</li>
+        </ul>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="bg-white rounded-2xl p-6 shadow">
+        <h3 class="text-2xl font-semibold mb-2">Redes & Servidores</h3>
+        <p class="text-gray-600 mb-3">Instalação e gestão de switches, routers e servidores.</p>
+        <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+          <li>VLANs, OSPF, BGP</li>
+          <li>Alta disponibilidade</li>
+          <li>Backups & DR</li>
+        </ul>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="bg-white rounded-2xl p-6 shadow">
+        <h3 class="text-2xl font-semibold mb-2">VPN & Segurança</h3>
+        <p class="text-gray-600 mb-3">Site-to-site e acesso remoto com criptografia forte.</p>
+        <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+          <li>IPsec, OpenVPN, WireGuard</li>
+          <li>MFA, NAC</li>
+          <li>Políticas Zero Trust</li>
+        </ul>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="bg-white rounded-2xl p-6 shadow">
+        <h3 class="text-2xl font-semibold mb-2">Monitorização & NOC</h3>
+        <p class="text-gray-600 mb-3">Observabilidade, dashboards e resposta a incidentes.</p>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="bg-white rounded-2xl p-6 shadow">
+        <h3 class="text-2xl font-semibold mb-2">Suporte Técnico</h3>
+        <p class="text-gray-600 mb-3">Helpdesk, on-site e gestão de ativos.</p>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="bg-white rounded-2xl p-6 shadow">
+        <h3 class="text-2xl font-semibold mb-2">Cloud & DevOps</h3>
+        <p class="text-gray-600 mb-3">Containers, IaC e pipelines CI/CD.</p>
+      </article>
+    </section>
+
+    <div class="mt-12 text-center">
+      <a href="contacto.html" class="px-6 py-3 rounded-xl bg-emerald-600 text-white font-medium shadow">Solicitar proposta</a>
+    </div>
+  </main>
+
+  <footer class="mt-24 bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto px-6 py-12 text-sm text-gray-400">© 2025 Minha Empresa</div>
+  </footer>
+</body>
+</html>

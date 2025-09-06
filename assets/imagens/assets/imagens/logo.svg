@@ -1,0 +1,14 @@
+<!-- Salve como assets/imagens/logo.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 320 96">
+  <defs>
+    <linearGradient id="lg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect rx="16" width="320" height="96" fill="url(#lg)"/>
+  <g fill="#fff">
+    <circle cx="60" cy="48" r="22" opacity="0.12"/>
+    <text x="110" y="60" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Minha Empresa</text>
+  </g>
+</svg>
